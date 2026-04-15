@@ -1,0 +1,28 @@
+.card img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+
+@media (max-width: 1500px) {
+  .card {
+    width: 33% !important;
+    margin-left: 0px !important;
+  }
+  
+} 
+
+@media (max-width: 900px) {
+  .card {
+    width: 50% !important;
+    margin-left: 0px !important;
+  }
+} 
+
+@media (max-width: 500px) {
+  .card {
+    width: 93% !important;
+    margin-left: 20px !important;
+  }
+}
